@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-11-23T11:26:48.798195+08:00",
+  "checked_at": "2026-11-30T11:53:21.447249+08:00",
   "repo": "trading-admin",
   "services": {
     "capital_com": {
       "status": "ok",
-      "latency_ms": 716
+      "latency_ms": 557
     },
     "telegram": {
       "status": "ok",
-      "latency_ms": 524
+      "latency_ms": 319
     },
     "github_api": {
       "status": "ok",
-      "latency_ms": 150,
+      "latency_ms": 172,
       "remaining": 5000,
       "limit": 5000
     }
