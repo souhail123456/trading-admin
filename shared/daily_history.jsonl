@@ -1303,3 +1303,5 @@
 {"event": "daily_snapshot", "bot": "fx", "timestamp": "2026-12-02T17:21:00.209002+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
 {"event": "daily_snapshot", "bot": "stock", "timestamp": "2026-12-03T08:42:51.523214+00:00", "equity": 94480.06, "cash": 70161.04, "positions": [{"symbol": "SPY", "qty": 33.0, "side": "long", "entry": 738.930606, "current": 736.94, "unrealized_pnl": -65.689998, "market_value": 24319.02}], "total_unrealized_pnl": -65.69}
 {"event": "daily_snapshot", "bot": "fx", "timestamp": "2026-12-03T08:42:51.523565+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
+{"event": "daily_snapshot", "bot": "stock", "timestamp": "2026-12-03T15:37:22.640045+00:00", "equity": 94436.17, "cash": 70161.04, "positions": [{"symbol": "SPY", "qty": 33.0, "side": "long", "entry": 738.930606, "current": 735.61, "unrealized_pnl": -109.579998, "market_value": 24275.13}], "total_unrealized_pnl": -109.58}
+{"event": "daily_snapshot", "bot": "fx", "timestamp": "2026-12-03T15:37:22.640200+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
