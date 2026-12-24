@@ -29,9 +29,9 @@
   "regime": "TRENDING",
   "alerts": [],
   "service_status": {
-    "timestamp": "2026-12-24T14:39:29Z"
+    "timestamp": "2026-12-24T19:23:35Z"
   },
-  "vix": 15.390000343322754,
+  "vix": 14.819999694824219,
   "recommendations": {
     "100": {
       "action": "ACTIVE",
@@ -42,7 +42,7 @@
       "reason": "Sharpe -1.08 in backtest \u2014 PA strategy permanently killed 2026-07"
     }
   },
-  "updated": "2026-12-24T14:39:33Z",
+  "updated": "2026-12-24T19:23:40Z",
   "cross_bot_risk": {
     "total_positions": 1,
     "total_exposure": 27107.21,
@@ -54,6 +54,6 @@
     },
     "overlaps": {},
     "flags": [],
-    "computed_at": "2026-12-24T14:39:58Z"
+    "computed_at": "2026-12-24T19:24:06Z"
   }
 }
