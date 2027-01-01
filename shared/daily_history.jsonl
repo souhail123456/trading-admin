@@ -1429,3 +1429,5 @@
 {"event": "daily_snapshot", "bot": "fx", "timestamp": "2026-12-31T20:25:05.587098+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
 {"event": "daily_snapshot", "bot": "stock", "timestamp": "2027-01-01T02:35:10.476248+00:00", "equity": 93908.49, "cash": 93908.49, "positions": [], "total_unrealized_pnl": 0.0}
 {"event": "daily_snapshot", "bot": "fx", "timestamp": "2027-01-01T02:35:10.476422+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
+{"event": "daily_snapshot", "bot": "stock", "timestamp": "2027-01-01T15:36:48.026702+00:00", "equity": 93908.49, "cash": 93908.49, "positions": [], "total_unrealized_pnl": 0.0}
+{"event": "daily_snapshot", "bot": "fx", "timestamp": "2027-01-01T15:36:48.026923+00:00", "total_realized_pnl": -13.35, "open_positions": [], "open_count": 0}
